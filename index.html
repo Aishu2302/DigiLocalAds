@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>DigiLocalAds</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+<style>
+
+body {
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    background: #f5f7fa;
+}
+@media (max-width: 768px) {
+    .hero h1 {
+        font-size: 24px;
+    }
+
+    .hero p {
+        font-size: 14px;
+    }
+}
+@media (max-width: 768px) {
+    .btn, .insta-btn {
+        padding: 10px 16px;
+        font-size: 14px;
+    }
+}
+@media (max-width: 768px) {
+    .card {
+        padding: 15px;
+    }
+}
+
+/* HEADER */
+header {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    background: #0f172a;
+    color: #fff;
+    padding: 18px;
+    font-size: 22px;
+    font-weight: bold;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+/* HERO */
+.hero {
+    text-align: center;
+    background: linear-gradient(to right, #0f172a 60%, #f97316);
+    color: white;
+    padding: 80px 20px;
+}
+
+.hero h1 {
+    font-size: 36px;
+}
+
+.hero p {
+    font-size: 18px;
+}
+
+/* BUTTONS */
+.btn {
+    display: inline-block;
+    padding: 14px 24px;
+    background: #25D366;
+    color: white;
+    text-decoration: none;
+    border-radius: 30px;
+    margin-top: 20px;
+    font-weight: 600;
+}
+
+.btn:hover {
+    background: #1ebe5d;
+}
+
+.insta-btn {
+    display: inline-block;
+    margin-top: 15px;
+    color: #f97316;
+    border: 1.5px solid #f97316;
+    padding: 10px 18px;
+    border-radius: 25px;
+    text-decoration: none;
+}
+
+.insta-btn:hover {
+    background: #f97316;
+    color: white;
+}
+
+/* SECTIONS */
+.section {
+    padding: 60px 20px;
+    text-align: center;
+}
+
+.section h2 {
+    font-size: 28px;
+    margin-bottom: 30px;
+}
+
+/* GRID */
+.services {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 25px;
+}
+
+/* CARD */
+.card {
+    background: white;
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+    transition: all 0.3s ease;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 12px 25px rgba(0,0,0,0.15);
+}
+
+.card img {
+    width: 100%;
+    height: fit-content;
+    border-radius: 9px;
+    object-fit: contain;
+}
+
+.card p {
+    font-size: 14px;
+}
+
+.card .btn {
+    margin-top: auto;
+    text-align: center;
+}
+
+.card h3 {
+    margin-top: 12px;
+}
+
+/* FOOTER */
+footer {
+    background: #0f172a;
+    border-top: 3px solid #f97316;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+    <img src="D:\DigiLocalAds\website\resources\icon.png" height="35">
+    DigiLocalAds
+</header>
+
+<!-- HERO -->
+<section class="hero">
+    <h1>Grow Your Business with DigiLocalAds 🚀</h1>
+    <p>We help Local Businesses get more Customers through smart Advertising</p>
+    <p><b>Trusted by Local Businesses to boost visibility & sales</b></p>
+
+    <a class="btn" href="https://wa.me/919356708881" target="_blank">
+        Contact Us on WhatsApp
+    </a>
+
+    <br><br>
+
+    <a class="insta-btn" href="https://www.instagram.com/digilocalads" target="_blank">
+        DM Us on Instagram
+    </a>
+</section>
+
+<!-- SERVICES -->
+<section class="section">
+    <h2>Our Services</h2>
+
+    <div class="services">
+        <div class="card">
+            <h3>📢 Instagram Promotion</h3>
+            <p>Grow your Reach and Engagement with targeted Instagram Ads</p>
+        </div>
+
+        <div class="card">
+            <h3>📍 Local Business Ads</h3>
+            <p>Promote your Business to nearby Customers</p>
+        </div>
+
+        <div class="card">
+            <h3>📊 Digital Marketing</h3>
+            <p>Boost your Online presence with Smart strategies</p>
+        </div>
+
+        <div class="card">
+            <h3>🚀 Business Growth</h3>
+            <p>Get more Leads and increase Sales</p>
+        </div>
+    </div>
+</section>
+
+<!-- ADVERTISEMENTS -->
+<section class="section">
+    <h2>Featured Businesses 🔥</h2>
+
+    <div class="services">
+
+        <!-- Ashberryz -->
+        <div class="card">
+            <img src="D:\DigiLocalAds\website\resources\Ashberryz.png">
+            <h3>Ashberryz 💖</h3>
+            <p>Stylish Hair Accessories including Claw Clips, Flower Clips,<br> Bow Clips, 
+                Scrunchies,<br> Bracelets & Butterfly Clips ✨</p>
+
+            <a href="https://www.instagram.com/ashberryz_" target="_blank" class="btn">
+                Visit on Instagram
+            </a>
+        </div>
+
+        <!-- BloomDigiWeb -->
+        <div class="card">
+            <img src="D:\DigiLocalAds\website\resources\Bloomdigiweb.png">
+            <h3>BloomDigiWeb 🌐</h3>
+            <p>We Design Websites and Grow your Business Online 🚀</p>
+
+            <a href="https://www.instagram.com/bloomdigiweb_" target="_blank" class="btn">
+                Visit on Instagram
+            </a>
+        </div>
+
+    </div>
+
+    <p style="margin-top:30px;">
+       <b>Want your Business featured here? Contact Us today 🚀</b> 
+    </p>
+
+</section>
+
+<!-- WHY -->
+<section class="section">
+    <h2>Why Choose Us</h2>
+    <p>Affordable | Local Targeting | Fast Results | Personal Support</p>
+</section>
+
+<!-- HOW -->
+<section class="section">
+    <h2>How It Works</h2>
+    <p>Contact → Share Details → We Promote → You Get Customers 🎯</p>
+</section>
+
+<!-- FOOTER -->
+<footer> © 2026 DigiLocalAds | Follow us on Instagram 
+    <a href="https://www.instagram.com/digilocalads" target="_blank" style="color:#fff; text-decoration:none;">
+         <img src="https://cdn-icons-png.flaticon.com/24/2111/2111463.png" style="vertical-align: middle; margin-right:5px;"> 
+        </a> </footer>
+
+</body>
+</html>
